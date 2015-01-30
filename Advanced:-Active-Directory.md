@@ -11,7 +11,7 @@ Find the realms property and edit it so that it reads:
 >         </list>
 >     </property>
 
-Next, uncomment the ldapBean definition so that it reads:
+Next, uncomment the ldapRealm bean definition so that it reads:
 
 >     <bean id="ldapRealm" class="org.owasp.dependencytrack.auth.ActiveDirectoryAuthenticationRealm">
 >         <property name="url" value="ldap://hostname:389"/>
