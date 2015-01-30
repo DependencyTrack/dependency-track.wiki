@@ -15,7 +15,7 @@ Upon starting up for the first time, a dependency-track directory will be create
 Additionally, the database will be automatically created and populated with data required for operation. 
 
 ##Logging In
-Open your web browser and enter the URL to Dependency-Track. For example: http://localhost/dtrack:8080
+Open your web browser and enter the URL to Dependency-Track. For example: http://localhost:8080/dtrack
 
 ![Dependency-Track Login Dialog](https://www.owasp.org/images/3/30/Dependency-Track-login-screenshot.png)
 
