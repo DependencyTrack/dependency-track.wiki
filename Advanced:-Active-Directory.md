@@ -22,3 +22,8 @@ Change the hostname, port, and suffix to match your Active Directory configurati
 
 ##User Management
 Login to Dependency-Track as an admin user. Proceed to the User Management functions. Add a new user and select the 'Is LDAP' checkbox. Authentication for this user will take place via Active Directory, but role/permissions to Dependency-Track is managed locally.
+
+##Role Assignment
+When authenticating users with Active Directory, the assignment of roles can be performed one of two ways:
+* Add each user to Dependency-Track and specify 'Is LDAP' and the role for the user.
+* Do not manually add users, rather set the value of defaultUserRole in application.properties to the role that all externally authenticated users should have.
