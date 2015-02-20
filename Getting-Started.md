@@ -5,7 +5,7 @@ Dependency-Track is a Java web application that is distributed as a WAR (Java We
 `mvn clean package`
 
 ##Downloading Binary Distribution
-Pre-compiled binaries are available for download at: [Bintray](https://bintray.com/stevespringett/owasp/dependency-track/)
+Pre-compiled binaries are available for download at [Bintray](https://bintray.com/stevespringett/owasp/dependency-track/).
 
 ##Installation
 Copy dtrack.war to your Servlet containers webapps directory. You may have to restart your Servlet container, or manually deploy, if the application doesn't deploy automatically.
